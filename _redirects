@@ -1,0 +1,5 @@
+# crobo.co.kr/admin -> 매출 대시보드 (Firebase Hosting, crobo-sales)
+# 200 이라 주소창은 crobo.co.kr/admin 을 유지한 채 내용만 가져온다.
+# 페이지는 껍데기이고 숫자는 Firestore 규칙이 지킨다 - 로그인 안 하면 한 건도 못 읽는다.
+/admin     /admin/                             301!
+/admin/*   https://crobo-sales.web.app/:splat  200
