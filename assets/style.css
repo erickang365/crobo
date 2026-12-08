@@ -13,7 +13,11 @@ header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdro
 nav{margin-left:auto;display:flex;gap:20px;font-size:15px}
 nav a{text-decoration:none;color:var(--ink-2)}nav a:hover{color:var(--ink)}
 .lang{font-size:13px;font-weight:700;border:1px solid var(--line);border-radius:99px;padding:4px 12px;text-decoration:none}
-@media(max-width:720px){nav{display:none}.lang{margin-left:auto}}
+.langs{display:flex;gap:6px}.lang.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+@media(max-width:720px){nav{display:none}.langs{margin-left:auto}.lang{padding:4px 8px}}
+html[lang^="zh"] body,html[lang="ja"] body{word-break:normal;line-break:strict;overflow-wrap:anywhere}
+html[lang^="zh"] body{font-family:Pretendard,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+html[lang="ja"] body{font-family:Pretendard,-apple-system,"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif}
 
 .hero{padding:88px 0 72px;background:linear-gradient(180deg,var(--bg),#fff)}
 .eyebrow{font-size:14px;font-weight:700;color:var(--accent);letter-spacing:.04em}
