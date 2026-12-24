@@ -114,3 +114,15 @@ footer a{padding:12px 8px;white-space:nowrap}
 .missing ul{list-style:none;margin:0;padding:0;max-width:640px;border-top:2px solid var(--ink)}
 .missing li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 16px;padding:6px 4px;border-bottom:1px solid var(--line)}
 @media(max-width:720px){.missing{padding:56px 0}}
+
+/* Opening film (assets/intro.js) */
+.intro-on{overflow:hidden}
+.intro{position:fixed;inset:0;z-index:100;overflow:hidden;background:#24A7CE;cursor:pointer;transition:opacity .3s ease}
+.intro video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.6,0,.2,1)}
+.intro div{position:absolute;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));display:flex;gap:8px;transition:opacity .2s}
+.intro button{min-height:44px;padding:0 18px;border:0;border-radius:99px;background:rgba(22,39,58,.78);color:#fff;font-family:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.intro button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.intro-out{pointer-events:none}
+.intro-out div{opacity:0}
+.intro-land{background:transparent;transition:background-color .5s ease}
+.intro-cut{opacity:0}
