@@ -97,6 +97,8 @@ dd{margin:0}
 dd a{display:inline-block;padding:10px 0;margin:-10px 0}
 .contact{background:var(--ink);color:#fff;border-radius:20px;padding:30px}
 .contact h3{margin:0;font-size:22px}
+.contact .noai{margin:20px 0 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.22);font-size:15px;line-height:1.65;color:rgba(255,255,255,.86)}
+.contact .noai strong{display:block;color:#fff}
 .reach{list-style:none;margin:14px 0 0;padding:0}
 .reach li{display:grid;gap:2px;padding:12px 0;border-top:1px solid rgba(255,255,255,.14)}
 .reach li:last-child{padding-bottom:0}
