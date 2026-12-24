@@ -190,5 +190,12 @@
     <span class="foot-langs"><a href="/" lang="ko">한국어</a><a href="/en/" lang="en">English</a><a href="/zh/" lang="zh-CN">中文</a></span>
   </div>
 </footer>
+<!-- Page-view count on our own server (page address and referrer) -->
+<script>
+(function () {
+  new Image().src = "https://stellar-script.com/__px?s=crobo&p=" + encodeURIComponent(location.pathname) +
+    "&r=" + encodeURIComponent(document.referrer) + "&t=" + Date.now();
+})();
+</script>
 </body>
 </html>
